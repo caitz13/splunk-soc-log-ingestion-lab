@@ -40,3 +40,8 @@ This lab uses virtual machines in Oracle VirtualBox to demonstrate authenticatio
 - **Multi-factor authentication:** Google Authenticator integrated with SSH through PAM.
 - **Virtualisation:** Oracle VirtualBox.
 
+## Learning Resource
+
+This practical lab forms part of my ongoing studies through the **CompTIA CySA+ CS0-004 – Prepare for the CySA+ CS0-004 Exam Through Real-World SOC Exercises** course on Udemy.
+
+The exercises are completed in my own virtual lab environment as part of my cybersecurity training and preparation for a career in Security Operations (SOC).
